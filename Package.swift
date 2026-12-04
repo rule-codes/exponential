@@ -5,16 +5,12 @@ let package = Package(
     name: "exponential",
     platforms: [.macOS(.v27), .iOS(.v27), .tvOS(.v27), .watchOS(.v27), .visionOS(.v27)],
     products: [
-        .library(name: "Exponential", targets: ["Exponential"]),
-        .library(name: "Exponential Foundation Integration", targets: ["Exponential Foundation Integration"]),
-        .library(name: "Exponential Test Support", targets: ["Exponential Test Support"]),
+        .library(name: "Exponential", targets: ["Exponential"])
     ],
     dependencies: [],
     targets: [
         .target(name: "Exponential", dependencies: [], path: "Sources/Exponential"),
-        .target(name: "Exponential Foundation Integration", dependencies: [.target(name: "Exponential")], path: "Sources/Exponential Foundation Integration"),
-        .target(name: "Exponential Test Support", dependencies: [.target(name: "Exponential")], path: "Tests/Support"),
-        .testTarget(name: "Exponential Tests", dependencies: [.target(name: "Exponential"), .target(name: "Exponential Test Support")], path: "Tests/Exponential Tests"),
+        .testTarget(name: "Exponential Tests", dependencies: [.target(name: "Exponential")], path: "Tests/Exponential Tests"),
     ],
     swiftLanguageModes: [.v6]
 )
