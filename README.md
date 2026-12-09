@@ -1,6 +1,6 @@
 # exponential
 
-Use this package when generic code needs exponentials or logarithms of a floating-point scalar without picking a math library: constrain on `Exponential.Protocol` and let the conforming type supply the backend. The package itself conforms no type; `Swift.Double` and `Swift.Float` conform only inside the tests, against the platform C runtime. For circular and hyperbolic functions, use the sibling package swift-trigonometry instead.
+Use this package when generic code needs exponentials or logarithms of a floating-point scalar without picking a math library: constrain on `Exponential.Protocol` and let the conforming type supply the backend. The package itself conforms no type; `Swift.Double` and `Swift.Float` conform only inside the tests, against the platform C runtime. For circular and hyperbolic functions, use the sibling package trigonometry instead.
 
 ## Laws
 
