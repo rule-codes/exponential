@@ -10,7 +10,16 @@ let package = Package(
     ],
     dependencies: [],
     targets: [
-        .target(name: "Exponential", dependencies: [], path: "Sources/Exponential"),
+        .target(
+            name: "Exponential",
+            dependencies: [.target(name: "Exponential Shims")],
+            path: "Sources/Exponential"
+        ),
+        .target(
+            name: "Exponential Shims",
+            path: "Sources/Exponential Shims",
+            publicHeadersPath: "include"
+        ),
         .target(
             name: "Exponential Test Support",
             dependencies: [.target(name: "Exponential")],
