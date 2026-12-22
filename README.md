@@ -4,6 +4,14 @@ Use this package when generic code needs exponentials or logarithms of a floatin
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/exponential", branch: "main")`
+- `.product(name: "Exponential", package: "exponential")`
+- `.product(name: "Exponential Test Support", package: "exponential")`
+
 ## Products
 
 - `Exponential` (library)
@@ -23,6 +31,10 @@ Class: atom.
 
 - `Exponential` (enum)
 - `Exponential.Protocol` (protocol)
+
+### Exponential_Test_Support
+
+- `Exponential.Laws` (enum)
 
 ## Laws
 
