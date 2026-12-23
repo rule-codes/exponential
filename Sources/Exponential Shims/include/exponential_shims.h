@@ -22,4 +22,14 @@ EXPONENTIAL_SHIM float exponential_log1pf(float x) { return __builtin_log1pf(x);
 EXPONENTIAL_SHIM float exponential_log2f(float x) { return __builtin_log2f(x); }
 EXPONENTIAL_SHIM float exponential_log10f(float x) { return __builtin_log10f(x); }
 
+#if !defined(_WIN32) && !defined(__ANDROID__) && (defined(__i386__) || defined(__x86_64__))
+EXPONENTIAL_SHIM long double exponential_expl(long double x) { return __builtin_expl(x); }
+EXPONENTIAL_SHIM long double exponential_expm1l(long double x) { return __builtin_expm1l(x); }
+EXPONENTIAL_SHIM long double exponential_exp2l(long double x) { return __builtin_exp2l(x); }
+EXPONENTIAL_SHIM long double exponential_logl(long double x) { return __builtin_logl(x); }
+EXPONENTIAL_SHIM long double exponential_log1pl(long double x) { return __builtin_log1pl(x); }
+EXPONENTIAL_SHIM long double exponential_log2l(long double x) { return __builtin_log2l(x); }
+EXPONENTIAL_SHIM long double exponential_log10l(long double x) { return __builtin_log10l(x); }
+#endif
+
 #endif
