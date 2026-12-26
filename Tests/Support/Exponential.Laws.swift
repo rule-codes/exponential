@@ -2,7 +2,6 @@ public import Exponential
 
 extension Exponential {
 
-    @frozen
     public enum Laws {}
 }
 
