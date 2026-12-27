@@ -13,7 +13,8 @@ let package = Package(
         .target(
             name: "Exponential",
             dependencies: [.target(name: "Exponential Shims")],
-            path: "Sources/Exponential"
+            path: "Sources/Exponential",
+            swiftSettings: [.enableExperimentalFeature("Extern")]
         ),
         .target(
             name: "Exponential Shims",
