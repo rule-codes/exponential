@@ -19,7 +19,8 @@ let package = Package(
         .target(
             name: "Exponential Shims",
             path: "Sources/Exponential Shims",
-            publicHeadersPath: "include"
+            publicHeadersPath: "include",
+            linkerSettings: [.linkedLibrary("m", .when(platforms: [.linux]))]
         ),
         .target(
             name: "Exponential Test Support",
